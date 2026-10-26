@@ -1,0 +1,26 @@
+[
+  {
+    "username": "wgy666",
+    "role": "B",
+    "tasks": "Task 1、O3",
+    "details": "指标流水线、PromQL、燃烧率告警、三行九格看板"
+  },
+  {
+    "username": "AllenTwillight05",
+    "role": "C",
+    "tasks": "Task 2",
+    "details": "R1/R2、上限预测、连接池调整、pprof与CPU拆分"
+  },
+  {
+    "username": "yangjunqiqq",
+    "role": "D",
+    "tasks": "Task 3、O1",
+    "details": "W1/W2/W3、组提交、内存与GC对比"
+  },
+  {
+    "username": "yollsplus",
+    "role": "E",
+    "tasks": "Task 4、报告汇总",
+    "details": "四道分析、数据出处核对、报告整合、归档与提交准备"
+  }
+]
