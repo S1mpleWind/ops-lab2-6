@@ -1,0 +1,1 @@
+{"status":"success","data":{"resultType":"vector","result":[{"metric":{"__name__":"http_inflight_requests","instance":"127.0.0.1:8080","job":"enrolld","route":"/api/courses/{id}"},"value":[1792999420.164,"0"]}]}}

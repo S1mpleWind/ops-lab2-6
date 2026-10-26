@@ -1,0 +1,10 @@
+O3_DONE firing= True
+Checking deploy/prometheus.yml
+  SUCCESS: 1 rule files found
+ SUCCESS: deploy/prometheus.yml is valid prometheus config file syntax
+
+Checking deploy/rules.yml
+  SUCCESS: 1 rules found
+
+report written 26027 characters
+REPORT_DONE

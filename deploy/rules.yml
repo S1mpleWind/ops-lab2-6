@@ -1,0 +1,14 @@
+# SLO: 99%读请求在50ms内成功；错误预算1%。14.4倍燃烧约50小时耗尽30天预算。
+# 教学窗口1m/5m且持续30s；生产应按流量与响应需求评估5m/1h等窗口。
+groups:
+  - name: enrolld-slo
+    interval: 5s
+    rules:
+      - alert: EnrolldReadSLOBurnRateHigh
+        expr: ((1 - sum(rate(http_request_duration_seconds_bucket{route="/api/courses/{id}",code="200",le="0.05"}[1m])) / sum(rate(http_requests_total{route="/api/courses/{id}"}[1m]))) / 0.01) > 14.4 and ((1 - sum(rate(http_request_duration_seconds_bucket{route="/api/courses/{id}",code="200",le="0.05"}[5m])) / sum(rate(http_requests_total{route="/api/courses/{id}"}[5m]))) / 0.01) > 14.4
+        for: 30s
+        labels:
+          severity: warning
+        annotations:
+          summary: "Read SLO error budget is burning above 14.4x"
+          description: "Server-side proxy SLI: code=200 and duration <=50ms; verify user-side failures too."

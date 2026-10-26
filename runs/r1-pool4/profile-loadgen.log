@@ -1,0 +1,7 @@
+loadgen：GET http://127.0.0.1:8080/api/courses/1，1 个阶段 × 40s，到达过程 poisson，超时 2s，GOMAXPROCS=1
+阶段 1/1：目标 308 请求/秒，已发出 12273，已成功 12267，在途 6，压测机 CPU 3%
+等待在途的 6 个请求结束（最多 2s）…
+警告（阶段 1）：发送滞后 p99 = 2.1 ms，压测机没能按计划发出请求
+step  target_rps   sent     ok  error_rate  mean_ms  p50_ms  p99_ms  max_ms  slo_good  lag_p99_ms  gen_cpu_pct  
+   1         308  12273  12273      0.0000    16.45   13.95   41.31   66.84    0.9985        2.06            3  
+ all              12273  12273      0.0000    16.45   13.95   41.31   66.84    0.9985        2.06            3  

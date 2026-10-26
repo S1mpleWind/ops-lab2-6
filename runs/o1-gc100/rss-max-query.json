@@ -1,0 +1,22 @@
+{
+  "query": "max_over_time(process_resident_memory_bytes{job=\"enrolld\"}[60s])",
+  "time": "1792999226",
+  "response": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {
+            "instance": "127.0.0.1:8080",
+            "job": "enrolld"
+          },
+          "value": [
+            1792999226,
+            "13344768"
+          ]
+        }
+      ]
+    }
+  }
+}

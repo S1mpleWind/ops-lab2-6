@@ -1,0 +1,24 @@
+File: enrolld
+Build ID: 02335bf76259e967bc5809fa0dd663f778f14f99
+Type: cpu
+Time: 2026-10-26 15:05:56 CST
+Duration: 20s, Total samples = 2430ms (12.15%)
+Showing nodes accounting for 2360ms, 97.12% of 2430ms total
+Dropped 49 nodes (cum <= 12.15ms)
+Showing top 15 nodes out of 31
+      flat  flat%   sum%        cum   cum%
+    2250ms 92.59% 92.59%     2250ms 92.59%  main.spin (inline)
+     110ms  4.53% 97.12%      110ms  4.53%  internal/runtime/syscall/linux.Syscall6
+         0     0% 97.12%       30ms  1.23%  bufio.(*Reader).Peek
+         0     0% 97.12%       30ms  1.23%  bufio.(*Reader).fill
+         0     0% 97.12%       80ms  3.29%  bufio.(*Writer).Flush
+         0     0% 97.12%       30ms  1.23%  internal/poll.(*FD).Read
+         0     0% 97.12%       80ms  3.29%  internal/poll.(*FD).Write
+         0     0% 97.12%      110ms  4.53%  internal/poll.ignoringEINTRIO (inline)
+         0     0% 97.12%     2260ms 93.00%  main.(*server).handleCourse
+         0     0% 97.12%     2260ms 93.00%  main.(*server).instrument.func1
+         0     0% 97.12%       30ms  1.23%  net.(*conn).Read
+         0     0% 97.12%       80ms  3.29%  net.(*conn).Write
+         0     0% 97.12%       30ms  1.23%  net.(*netFD).Read
+         0     0% 97.12%       80ms  3.29%  net.(*netFD).Write
+         0     0% 97.12%     2260ms 93.00%  net/http.(*ServeMux).ServeHTTP

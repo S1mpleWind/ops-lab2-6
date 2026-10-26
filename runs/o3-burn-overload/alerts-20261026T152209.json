@@ -1,0 +1,1 @@
+{"status":"success","data":{"alerts":[{"labels":{"alertname":"EnrolldReadSLOBurnRateHigh","severity":"warning"},"annotations":{"description":"Server-side proxy SLI: code=200 and duration <=50ms; verify user-side failures too.","summary":"Read SLO error budget is burning above 14.4x"},"state":"pending","activeAt":"2026-10-26T07:21:43.283539458Z","value":"1e+02"}]}}

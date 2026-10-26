@@ -1,0 +1,278 @@
+[
+  {
+    "step": "5",
+    "query": "count_over_time(process_cpu_seconds_total{job=\"enrolld\"}[25s])",
+    "time": "1792998539",
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "instance": "127.0.0.1:8080",
+              "job": "enrolld"
+            },
+            "value": [
+              1792998539,
+              "25"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "step": "5",
+    "query": "sum_over_time(up{job=\"enrolld\"}[25s])",
+    "time": "1792998539",
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "instance": "127.0.0.1:8080",
+              "job": "enrolld"
+            },
+            "value": [
+              1792998539,
+              "25"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "step": "5",
+    "query": "count_over_time(up{job=\"enrolld\"}[25s])",
+    "time": "1792998539",
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "instance": "127.0.0.1:8080",
+              "job": "enrolld"
+            },
+            "value": [
+              1792998539,
+              "25"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "step": "5",
+    "query": "max_over_time(scrape_duration_seconds{job=\"enrolld\"}[25s])",
+    "time": "1792998539",
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "instance": "127.0.0.1:8080",
+              "job": "enrolld"
+            },
+            "value": [
+              1792998539,
+              "0.009999595"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "step": "6",
+    "query": "count_over_time(process_cpu_seconds_total{job=\"enrolld\"}[25s])",
+    "time": "1792998569",
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "instance": "127.0.0.1:8080",
+              "job": "enrolld"
+            },
+            "value": [
+              1792998569,
+              "25"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "step": "6",
+    "query": "sum_over_time(up{job=\"enrolld\"}[25s])",
+    "time": "1792998569",
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "instance": "127.0.0.1:8080",
+              "job": "enrolld"
+            },
+            "value": [
+              1792998569,
+              "25"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "step": "6",
+    "query": "count_over_time(up{job=\"enrolld\"}[25s])",
+    "time": "1792998569",
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "instance": "127.0.0.1:8080",
+              "job": "enrolld"
+            },
+            "value": [
+              1792998569,
+              "25"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "step": "6",
+    "query": "max_over_time(scrape_duration_seconds{job=\"enrolld\"}[25s])",
+    "time": "1792998569",
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "instance": "127.0.0.1:8080",
+              "job": "enrolld"
+            },
+            "value": [
+              1792998569,
+              "0.074283956"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "step": "7",
+    "query": "count_over_time(process_cpu_seconds_total{job=\"enrolld\"}[25s])",
+    "time": "1792998599",
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "instance": "127.0.0.1:8080",
+              "job": "enrolld"
+            },
+            "value": [
+              1792998599,
+              "2"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "step": "7",
+    "query": "sum_over_time(up{job=\"enrolld\"}[25s])",
+    "time": "1792998599",
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "instance": "127.0.0.1:8080",
+              "job": "enrolld"
+            },
+            "value": [
+              1792998599,
+              "2"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "step": "7",
+    "query": "count_over_time(up{job=\"enrolld\"}[25s])",
+    "time": "1792998599",
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "instance": "127.0.0.1:8080",
+              "job": "enrolld"
+            },
+            "value": [
+              1792998599,
+              "25"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "step": "7",
+    "query": "max_over_time(scrape_duration_seconds{job=\"enrolld\"}[25s])",
+    "time": "1792998599",
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "instance": "127.0.0.1:8080",
+              "job": "enrolld"
+            },
+            "value": [
+              1792998599,
+              "1.001133005"
+            ]
+          }
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,63 @@
+{
+  "calc": {
+    "db": 10.4035,
+    "cpu": 0.475573,
+    "pool": 384.4859902917288,
+    "C": 2102.726605589468,
+    "C2": 2200.244227109209,
+    "P2": 46,
+    "r2": "r2-pool46"
+  },
+  "fsync_mean_ms": 1.2576666666666667,
+  "write_predicted_tps": 795.1232441028359,
+  "spin_flat_pct": 92.59,
+  "cpu_ref_ms": 0.454495,
+  "other_cpu_ms": 0.03367807949999997,
+  "little": [
+    {
+      "step": "1",
+      "server_rps": 80.5833,
+      "server_mean_ms": 10.7767,
+      "L_calc": 0.86842204911,
+      "L_sampled": 0.68
+    },
+    {
+      "step": "5",
+      "server_rps": 313.667,
+      "server_mean_ms": 16.2368,
+      "L_calc": 5.092948345599999,
+      "L_sampled": 5.12
+    },
+    {
+      "step": "9",
+      "server_rps": 461.542,
+      "server_mean_ms": 1002.29,
+      "L_calc": 462.59893117999997,
+      "L_sampled": 463.28
+    }
+  ],
+  "burn_rate": 3.500000000000003,
+  "budget_exhaust_hours": 205.71428571428552,
+  "mean_stage_p99_ms": 358.7,
+  "all_p99_ms": 1011.2,
+  "gc": [
+    {
+      "GOGC": "100",
+      "gc_cycles_delta": 5989.0,
+      "gc_cpu_seconds_delta": 1.017895991,
+      "rss_end_MiB": 9.90625,
+      "rss_max_MiB": 12.7265625,
+      "p99_ms": 3.47,
+      "ok_rps": 99.8
+    },
+    {
+      "GOGC": "400",
+      "gc_cycles_delta": 1497.0,
+      "gc_cpu_seconds_delta": 0.332058061,
+      "rss_end_MiB": 24.9375,
+      "rss_max_MiB": 24.9296875,
+      "p99_ms": 1.93,
+      "ok_rps": 99.8
+    }
+  ]
+}

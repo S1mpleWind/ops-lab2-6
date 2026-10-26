@@ -1,0 +1,5 @@
+go test -count=1 ./...
+ok  	enroll-lab/cmd/enrolld	0.795s
+ok  	enroll-lab/cmd/loadgen	3.162s
+ok  	enroll-lab/cmd/promsteps	0.004s
+ok  	enroll-lab/internal/metrics	0.004s

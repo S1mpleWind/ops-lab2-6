@@ -1,0 +1,1 @@
+{"status":"success","data":{"resultType":"vector","result":[{"metric":{"__name__":"enroll_commits_total","instance":"127.0.0.1:8080","job":"enrolld"},"value":[1792999420.162,"0"]}]}}

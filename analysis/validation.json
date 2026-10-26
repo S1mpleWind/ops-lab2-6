@@ -1,0 +1,60 @@
+{
+  "runs": [
+    {
+      "name": "t1-light",
+      "stages": 3,
+      "warnings": []
+    },
+    {
+      "name": "r1-pool4",
+      "stages": 9,
+      "warnings": []
+    },
+    {
+      "name": "w1-each",
+      "stages": 8,
+      "warnings": [
+        {
+          "step": "8",
+          "warn": "发送滞后 p99 = 2.4 ms，压测机没能按计划发出请求"
+        }
+      ]
+    },
+    {
+      "name": "w2-group",
+      "stages": 7,
+      "warnings": []
+    },
+    {
+      "name": "w3-interval",
+      "stages": 3,
+      "warnings": []
+    },
+    {
+      "name": "o1-gc100",
+      "stages": 2,
+      "warnings": []
+    },
+    {
+      "name": "o1-gc400",
+      "stages": 2,
+      "warnings": []
+    },
+    {
+      "name": "o3-burn-overload",
+      "stages": 4,
+      "warnings": []
+    },
+    {
+      "name": "r2-pool46",
+      "stages": 7,
+      "warnings": [
+        {
+          "step": "7",
+          "warn": "发送滞后 p99 = 14.1 ms，压测机没能按计划发出请求"
+        }
+      ]
+    }
+  ],
+  "sensitive_scan_candidates": []
+}

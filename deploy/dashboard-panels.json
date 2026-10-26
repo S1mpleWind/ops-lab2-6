@@ -1,0 +1,74 @@
+[
+  [
+    "业务 · 读请求达标率（目标99%）",
+    [
+      "sum(rate(http_request_duration_seconds_bucket{route=\"/api/courses/{id}\",code=\"200\",le=\"0.05\"}[1m])) / sum(rate(http_requests_total{route=\"/api/courses/{id}\"}[1m]))",
+      "vector(0.99)"
+    ],
+    "成功且≤50ms / 全部完成请求；服务端代理，不能替代用户侧SLI"
+  ],
+  [
+    "业务 · 选课提交成功率",
+    [
+      "(sum(rate(http_requests_total{route=\"/api/enroll\",code=\"200\"}[1m])) or vector(0)) / sum(rate(http_requests_total{route=\"/api/enroll\"}[1m]))"
+    ],
+    "提交成功率；本示例无业务拒绝分类"
+  ],
+  [
+    "业务 · 已确认选课记录",
+    [
+      "enroll_commits_total"
+    ],
+    "累计已确认提交量；示例未提供在线人数或10分钟完成目标分母，不能伪造"
+  ],
+  [
+    "服务 · QPS与5xx率",
+    [
+      "sum(rate(http_requests_total{route=\"/api/courses/{id}\"}[1m]))",
+      "(sum(rate(http_requests_total{route=\"/api/courses/{id}\",code=~\"5..\"}[1m])) or vector(0)) / sum(rate(http_requests_total{route=\"/api/courses/{id}\"}[1m]))"
+    ],
+    "不同量纲分曲线读数，详情显示每条当前值"
+  ],
+  [
+    "服务 · p50与p99（ms）",
+    [
+      "1000 * histogram_quantile(0.5, sum by (le) (rate(http_request_duration_seconds_bucket{route=\"/api/courses/{id}\"}[1m])))",
+      "1000 * histogram_quantile(0.99, sum by (le) (rate(http_request_duration_seconds_bucket{route=\"/api/courses/{id}\"}[1m])))"
+    ],
+    "直方图先聚合桶，再取分位数"
+  ],
+  [
+    "服务 · 在途与连接池等待",
+    [
+      "http_inflight_requests{route=\"/api/courses/{id}\"}",
+      "1000 * histogram_quantile(0.99, sum by (le)(rate(db_pool_wait_seconds_bucket[1m])))"
+    ],
+    "在途请求（个）/连接池等待p99（ms）"
+  ],
+  [
+    "资源 · CPU排队与可用内存",
+    [
+      "rate(process_cpu_seconds_total{job=\"enrolld\"}[1m])",
+      "rate(node_pressure_cpu_waiting_seconds_total[1m])",
+      "node_memory_MemAvailable_bytes / 1048576"
+    ],
+    "CPU核数 / PSI比例 / 内存MiB；各曲线独立标度"
+  ],
+  [
+    "资源 · 磁盘等待与利用率",
+    [
+      "1000 * rate(node_disk_write_time_seconds_total{device=\"vda\"}[1m]) / rate(node_disk_writes_completed_total{device=\"vda\"}[1m])",
+      "rate(node_disk_io_time_seconds_total{device=\"vda\"}[1m])"
+    ],
+    "写await（ms）/磁盘util（比例）"
+  ],
+  [
+    "资源 · 网络与连接",
+    [
+      "rate(node_network_transmit_bytes_total{device=\"lo\"}[1m]) / 1024",
+      "node_sockstat_TCP_inuse",
+      "rate(node_netstat_TcpExt_ListenOverflows[1m])"
+    ],
+    "回环发送KiB/s / TCP连接 / listen溢出每秒；必做不测公网带宽"
+  ]
+]

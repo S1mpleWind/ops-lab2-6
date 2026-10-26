@@ -1,0 +1,4 @@
+step,target_rps,server_rps,server_error_rate,server_p99_ms,server_mean_ms,inflight_avg,cpu_cores,cpu_ms_per_req,cpu_wait_threads,sched_wait_p99_ms,pool_in_use_avg,pool_wait_p99_ms,db_query_mean_ms,fsync_per_s,fsync_mean_ms,fsync_p99_ms,batch_mean,goroutines_max,server_slo_good
+1,0,,,,,0,0.000359417,,0.00032451,0.484,0,NaN,NaN,0,NaN,NaN,NaN,6,
+2,50,51.6667,0,19.9,10.6763,0.2,0.0248472,0.480913,0.0215912,0.491106,0.2,0.994814,10.2746,0,NaN,NaN,NaN,13,1
+3,100,95.75,0,19.9043,10.8466,0.92,0.0455361,0.475573,0.0417439,0.489549,0.92,2.50667,10.4035,0,NaN,NaN,NaN,17,1
