@@ -1,0 +1,109 @@
+{
+  "time": "1793020182",
+  "queries": {
+    "server_rps": "sum(rate(http_requests_total{route=\"/api/issues/analyze\"}[25s]))",
+    "server_error_rate": "(sum(rate(http_requests_total{route=\"/api/issues/analyze\",code=~\"5..\"}[25s])) or vector(0)) / sum(rate(http_requests_total{route=\"/api/issues/analyze\"}[25s]))",
+    "server_p99_ms": "1000 * histogram_quantile(0.99,sum by (le)(rate(http_request_duration_seconds_bucket{route=\"/api/issues/analyze\"}[25s])))",
+    "cpu_cores": "rate(process_cpu_seconds_total[25s])",
+    "cpu_ms_per_req": "1000 * sum(rate(process_cpu_seconds_total[25s])) / sum(rate(http_requests_total{route=\"/api/issues/analyze\"}[25s]))",
+    "scrapes_ok": "sum_over_time(up{job=\"issuescope\"}[25s])"
+  },
+  "responses": {
+    "server_rps": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {},
+            "value": [
+              1793020182,
+              "104.38678703943395"
+            ]
+          }
+        ]
+      }
+    },
+    "server_error_rate": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {},
+            "value": [
+              1793020182,
+              "0"
+            ]
+          }
+        ]
+      }
+    },
+    "server_p99_ms": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {},
+            "value": [
+              1793020182,
+              "9.160194174757274"
+            ]
+          }
+        ]
+      }
+    },
+    "cpu_cores": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "instance": "127.0.0.1:18083",
+              "job": "issuescope"
+            },
+            "value": [
+              1793020182,
+              "0.24139557063182826"
+            ]
+          }
+        ]
+      }
+    },
+    "cpu_ms_per_req": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {},
+            "value": [
+              1793020182,
+              "2.3125107830039524"
+            ]
+          }
+        ]
+      }
+    },
+    "scrapes_ok": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "instance": "127.0.0.1:18083",
+              "job": "issuescope"
+            },
+            "value": [
+              1793020182,
+              "25"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

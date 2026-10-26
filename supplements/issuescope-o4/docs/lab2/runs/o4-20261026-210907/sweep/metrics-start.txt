@@ -1,0 +1,44 @@
+# HELP http_requests_total Completed HTTP requests by method, route template and status.
+# TYPE http_requests_total counter
+# HELP http_request_duration_seconds ASGI duration through final response body, seconds.
+# TYPE http_request_duration_seconds histogram
+http_requests_total{method="GET",route="/api/health",code="200"} 1
+http_request_duration_seconds_bucket{method="GET",route="/api/health",code="200",le="0.001"} 0
+http_request_duration_seconds_bucket{method="GET",route="/api/health",code="200",le="0.0025"} 0
+http_request_duration_seconds_bucket{method="GET",route="/api/health",code="200",le="0.005"} 1
+http_request_duration_seconds_bucket{method="GET",route="/api/health",code="200",le="0.01"} 1
+http_request_duration_seconds_bucket{method="GET",route="/api/health",code="200",le="0.02"} 1
+http_request_duration_seconds_bucket{method="GET",route="/api/health",code="200",le="0.05"} 1
+http_request_duration_seconds_bucket{method="GET",route="/api/health",code="200",le="0.1"} 1
+http_request_duration_seconds_bucket{method="GET",route="/api/health",code="200",le="0.2"} 1
+http_request_duration_seconds_bucket{method="GET",route="/api/health",code="200",le="0.5"} 1
+http_request_duration_seconds_bucket{method="GET",route="/api/health",code="200",le="1.0"} 1
+http_request_duration_seconds_bucket{method="GET",route="/api/health",code="200",le="2.0"} 1
+http_request_duration_seconds_bucket{method="GET",route="/api/health",code="200",le="5.0"} 1
+http_request_duration_seconds_bucket{method="GET",route="/api/health",code="200",le="10.0"} 1
+http_request_duration_seconds_bucket{method="GET",route="/api/health",code="200",le="+Inf"} 1
+http_request_duration_seconds_sum{method="GET",route="/api/health",code="200"} 0.00482538397773
+http_request_duration_seconds_count{method="GET",route="/api/health",code="200"} 1
+http_requests_total{method="POST",route="/api/issues/analyze",code="200"} 3024
+http_request_duration_seconds_bucket{method="POST",route="/api/issues/analyze",code="200",le="0.001"} 0
+http_request_duration_seconds_bucket{method="POST",route="/api/issues/analyze",code="200",le="0.0025"} 1866
+http_request_duration_seconds_bucket{method="POST",route="/api/issues/analyze",code="200",le="0.005"} 2899
+http_request_duration_seconds_bucket{method="POST",route="/api/issues/analyze",code="200",le="0.01"} 3015
+http_request_duration_seconds_bucket{method="POST",route="/api/issues/analyze",code="200",le="0.02"} 3022
+http_request_duration_seconds_bucket{method="POST",route="/api/issues/analyze",code="200",le="0.05"} 3022
+http_request_duration_seconds_bucket{method="POST",route="/api/issues/analyze",code="200",le="0.1"} 3024
+http_request_duration_seconds_bucket{method="POST",route="/api/issues/analyze",code="200",le="0.2"} 3024
+http_request_duration_seconds_bucket{method="POST",route="/api/issues/analyze",code="200",le="0.5"} 3024
+http_request_duration_seconds_bucket{method="POST",route="/api/issues/analyze",code="200",le="1.0"} 3024
+http_request_duration_seconds_bucket{method="POST",route="/api/issues/analyze",code="200",le="2.0"} 3024
+http_request_duration_seconds_bucket{method="POST",route="/api/issues/analyze",code="200",le="5.0"} 3024
+http_request_duration_seconds_bucket{method="POST",route="/api/issues/analyze",code="200",le="10.0"} 3024
+http_request_duration_seconds_bucket{method="POST",route="/api/issues/analyze",code="200",le="+Inf"} 3024
+http_request_duration_seconds_sum{method="POST",route="/api/issues/analyze",code="200"} 8.31960639468
+http_request_duration_seconds_count{method="POST",route="/api/issues/analyze",code="200"} 3024
+# HELP process_cpu_seconds_total Process user and system CPU seconds.
+# TYPE process_cpu_seconds_total counter
+process_cpu_seconds_total 7.754785708
+# HELP process_resident_memory_bytes Resident process memory in bytes.
+# TYPE process_resident_memory_bytes gauge
+process_resident_memory_bytes 95477760

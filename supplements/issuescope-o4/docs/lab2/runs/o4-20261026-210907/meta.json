@@ -1,0 +1,29 @@
+{
+  "started": "2026-10-26T21:09:07.092295+08:00",
+  "endpoint": "POST /api/issues/analyze",
+  "body_bytes": 71492,
+  "workers": 1,
+  "service_cpu": 4,
+  "generator_cpu": 0,
+  "git_commit": "d539c02b11f0f49ba85ce409e4a54b8c4ce6245f",
+  "git_status": " M .gitignore\n M backend/app/main.py\n?? backend/app/core/metrics.py\n?? backend/tests/test_metrics.py\n?? docs/lab2/\n?? scripts/o4_benchmark.py\n?? scripts/o4_report.py\n",
+  "python": "Python 3.12.10",
+  "kernel": "Linux 6.18.33.2-microsoft-standard-WSL2\n",
+  "environment": "WSL; in-memory repository store; no external integrations; single uvicorn worker",
+  "service_command": [
+    "taskset",
+    "-c",
+    "4",
+    "/home/ivon/code/course/ops/IssueScope/backend/.venv/bin/python",
+    "-m",
+    "uvicorn",
+    "app.main:app",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "18083",
+    "--workers",
+    "1",
+    "--no-access-log"
+  ]
+}

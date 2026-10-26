@@ -1,0 +1,215 @@
+{
+  "clock_ticks_per_second": 100,
+  "samples": [
+    {
+      "unix": 1793020019.5323474,
+      "user_ticks": 69,
+      "system_ticks": 10,
+      "cpu": 4,
+      "rss_pages": 23180
+    },
+    {
+      "unix": 1793020020.5332243,
+      "user_ticks": 90,
+      "system_ticks": 11,
+      "cpu": 4,
+      "rss_pages": 23268
+    },
+    {
+      "unix": 1793020021.5336375,
+      "user_ticks": 109,
+      "system_ticks": 11,
+      "cpu": 4,
+      "rss_pages": 23268
+    },
+    {
+      "unix": 1793020022.5342767,
+      "user_ticks": 129,
+      "system_ticks": 12,
+      "cpu": 4,
+      "rss_pages": 23268
+    },
+    {
+      "unix": 1793020023.5346682,
+      "user_ticks": 148,
+      "system_ticks": 13,
+      "cpu": 4,
+      "rss_pages": 23312
+    },
+    {
+      "unix": 1793020024.5350425,
+      "user_ticks": 169,
+      "system_ticks": 15,
+      "cpu": 4,
+      "rss_pages": 23312
+    },
+    {
+      "unix": 1793020025.5357597,
+      "user_ticks": 190,
+      "system_ticks": 16,
+      "cpu": 4,
+      "rss_pages": 23356
+    },
+    {
+      "unix": 1793020026.5424182,
+      "user_ticks": 214,
+      "system_ticks": 17,
+      "cpu": 4,
+      "rss_pages": 23356
+    },
+    {
+      "unix": 1793020027.5428412,
+      "user_ticks": 234,
+      "system_ticks": 18,
+      "cpu": 4,
+      "rss_pages": 23356
+    },
+    {
+      "unix": 1793020026.745328,
+      "user_ticks": 255,
+      "system_ticks": 20,
+      "cpu": 4,
+      "rss_pages": 23356
+    },
+    {
+      "unix": 1793020027.7457964,
+      "user_ticks": 274,
+      "system_ticks": 22,
+      "cpu": 4,
+      "rss_pages": 23356
+    },
+    {
+      "unix": 1793020028.7462811,
+      "user_ticks": 295,
+      "system_ticks": 25,
+      "cpu": 4,
+      "rss_pages": 23356
+    },
+    {
+      "unix": 1793020029.749089,
+      "user_ticks": 316,
+      "system_ticks": 25,
+      "cpu": 4,
+      "rss_pages": 23356
+    },
+    {
+      "unix": 1793020030.752263,
+      "user_ticks": 338,
+      "system_ticks": 25,
+      "cpu": 4,
+      "rss_pages": 23356
+    },
+    {
+      "unix": 1793020031.7546709,
+      "user_ticks": 359,
+      "system_ticks": 26,
+      "cpu": 4,
+      "rss_pages": 23356
+    },
+    {
+      "unix": 1793020032.7576492,
+      "user_ticks": 380,
+      "system_ticks": 27,
+      "cpu": 4,
+      "rss_pages": 23356
+    },
+    {
+      "unix": 1793020033.7579842,
+      "user_ticks": 404,
+      "system_ticks": 29,
+      "cpu": 4,
+      "rss_pages": 23356
+    },
+    {
+      "unix": 1793020034.759543,
+      "user_ticks": 427,
+      "system_ticks": 29,
+      "cpu": 4,
+      "rss_pages": 23356
+    },
+    {
+      "unix": 1793020035.7598722,
+      "user_ticks": 449,
+      "system_ticks": 29,
+      "cpu": 4,
+      "rss_pages": 23356
+    },
+    {
+      "unix": 1793020036.7602997,
+      "user_ticks": 473,
+      "system_ticks": 30,
+      "cpu": 4,
+      "rss_pages": 23356
+    },
+    {
+      "unix": 1793020037.7630146,
+      "user_ticks": 496,
+      "system_ticks": 30,
+      "cpu": 4,
+      "rss_pages": 23400
+    },
+    {
+      "unix": 1793020038.7633173,
+      "user_ticks": 517,
+      "system_ticks": 31,
+      "cpu": 4,
+      "rss_pages": 23400
+    },
+    {
+      "unix": 1793020039.763812,
+      "user_ticks": 542,
+      "system_ticks": 33,
+      "cpu": 4,
+      "rss_pages": 23324
+    },
+    {
+      "unix": 1793020040.764734,
+      "user_ticks": 560,
+      "system_ticks": 33,
+      "cpu": 4,
+      "rss_pages": 23368
+    },
+    {
+      "unix": 1793020041.7666938,
+      "user_ticks": 583,
+      "system_ticks": 34,
+      "cpu": 4,
+      "rss_pages": 23368
+    },
+    {
+      "unix": 1793020042.7675369,
+      "user_ticks": 601,
+      "system_ticks": 35,
+      "cpu": 4,
+      "rss_pages": 23368
+    },
+    {
+      "unix": 1793020043.770158,
+      "user_ticks": 622,
+      "system_ticks": 35,
+      "cpu": 4,
+      "rss_pages": 23368
+    },
+    {
+      "unix": 1793020044.7707796,
+      "user_ticks": 643,
+      "system_ticks": 35,
+      "cpu": 4,
+      "rss_pages": 23368
+    },
+    {
+      "unix": 1793020045.7711058,
+      "user_ticks": 663,
+      "system_ticks": 36,
+      "cpu": 4,
+      "rss_pages": 23368
+    },
+    {
+      "unix": 1793020046.7714655,
+      "user_ticks": 683,
+      "system_ticks": 37,
+      "cpu": 4,
+      "rss_pages": 23368
+    }
+  ]
+}

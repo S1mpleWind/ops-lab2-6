@@ -1,0 +1,2 @@
+step,target_rps,server_rps,server_error_rate,server_p99_ms,cpu_cores,cpu_ms_per_req,scrapes_ok
+1,100,104.38678703943395,0.0,9.160194174757274,0.24139557063182826,2.3125107830039524,25.0

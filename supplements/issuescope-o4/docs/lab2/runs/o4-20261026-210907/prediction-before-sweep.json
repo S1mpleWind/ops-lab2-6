@@ -1,0 +1,8 @@
+{
+  "time": "2026-10-26T21:09:41.362380+08:00",
+  "baseline_cpu_ms_per_req": 2.3125107830039524,
+  "capacity_cpu_cores": 1,
+  "predicted_rps": 432.43041604372524,
+  "rates": "130,259,346,432,519,649",
+  "hypothesis": "One pinned uvicorn worker reaches CPU capacity, then throughput flattens and client latency/timeouts rise; no network/disk/LLM capacity claim."
+}

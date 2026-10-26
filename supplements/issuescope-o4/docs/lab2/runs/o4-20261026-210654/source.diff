@@ -1,0 +1,29 @@
+diff --git a/backend/app/main.py b/backend/app/main.py
+index 0b7c593..98ddd5e 100644
+--- a/backend/app/main.py
++++ b/backend/app/main.py
+@@ -1,6 +1,8 @@
+ """FastAPI application factory and root configuration."""
+ 
+ from fastapi import FastAPI
++from fastapi.responses import Response
++from app.core.metrics import REDMetrics, REDMiddleware
+ from fastapi.middleware.cors import CORSMiddleware
+ 
+ from app.assistant.router import router as assistant_router
+@@ -48,6 +50,15 @@ def create_app() -> FastAPI:
+     # Runs after CORS so preflight requests don't trigger auth logic.
+     app.add_middleware(AuthMiddleware)
+ 
++    # Process-local registry; place metrics outside auth/CORS to include their errors.
++    registry = REDMetrics()
++    app.state.red_metrics = registry
++    app.add_middleware(REDMiddleware, registry=registry)
++
++    @app.get("/metrics", include_in_schema=False)
++    async def prometheus_metrics() -> Response:
++        return Response(registry.render(), media_type="text/plain; version=0.0.4")
++
+     app.include_router(health.router, prefix="/api")
+     app.include_router(version.router, prefix="/api")
+     app.include_router(repositories.router, prefix="/api")
