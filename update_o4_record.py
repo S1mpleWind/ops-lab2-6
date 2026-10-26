@@ -14,7 +14,7 @@ section='''### O4：IssueScope 项目迁移（WSL本地验证）
 **这些CPU数据来自WSL，仅为本地验证，不作为真实云主机的正式成绩数据。** 固定长正文、单worker、一核、内存存储、无外部模型与GitHub调用是结论成立条件；正式评分须在真实Linux云主机以相同代码重新校准、预测与测量。
 
 '''
-p=root/'LAB2.md';s=p.read_text();assert old in s;s=s.replace(old,new).replace('## 8. 成员分工与复现',section+'## 8. 成员分工与复现',1);p.write_text(s)
-p=root/'report.py';s=p.read_text();marker="Path('LAB2.md').write_text(";assert marker in s
-s=s.replace(marker,'report=report.replace('+repr(old)+','+repr(new)+').replace('+repr('## 8. 成员分工与复现')+','+repr(section+'## 8. 成员分工与复现')+',1)\n'+marker,1);p.write_text(s)
+p=root/'LAB2.md';s=p.read_text(encoding='utf-8');assert old in s;s=s.replace(old,new).replace('## 8. 成员分工与复现',section+'## 8. 成员分工与复现',1);p.write_text(s,encoding='utf-8')
+p=root/'report.py';s=p.read_text(encoding='utf-8');marker="Path('LAB2.md').write_text(";assert marker in s
+s=s.replace(marker,'report=report.replace('+repr(old)+','+repr(new)+').replace('+repr('## 8. 成员分工与复现')+','+repr(section+'## 8. 成员分工与复现')+',1)\n'+marker,1);p.write_text(s,encoding='utf-8')
 print('O4 record updated',root)
