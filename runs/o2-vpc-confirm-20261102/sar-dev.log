@@ -1,0 +1,601 @@
+Linux 5.15.0-186-generic (master-server1) 	2026-11-02 	_x86_64_	(2 CPU)
+
+20:24:50        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:24:51           lo     14.00     14.00      1.44      1.44      0.00      0.00      0.00      0.00
+20:24:51         eth0     50.00     50.00     19.20     20.45      0.00      0.00      0.00      0.00
+
+20:24:51        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:24:52           lo      4.00      4.00      0.42      0.42      0.00      0.00      0.00      0.00
+20:24:52         eth0     23.00     18.00      5.36     49.09      0.00      0.00      0.00      0.00
+
+20:24:52        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:24:53           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:24:53         eth0      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+
+20:24:53        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:24:54           lo     10.00     10.00      1.05      1.05      0.00      0.00      0.00      0.00
+20:24:54         eth0      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+
+20:24:54        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:24:55           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:24:55         eth0      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+
+20:24:55        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:24:56           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:24:56         eth0      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+
+20:24:56        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:24:57           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:24:57         eth0     21.00     22.00      3.67      4.51      0.00      0.00      0.00      0.00
+
+20:24:57        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:24:58           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:24:58         eth0      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+
+20:24:58        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:24:59           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:24:59         eth0      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+
+20:24:59        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:00           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:00         eth0     43.00     46.00     10.46     11.35      0.00      0.00      0.00      0.00
+
+20:25:00        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:01           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:01         eth0      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+
+20:25:01        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:02           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:02         eth0     19.00     16.00     15.35      2.20      0.00      0.00      0.00      0.00
+
+20:25:02        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:03           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:03         eth0      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+
+20:25:03        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:04           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:04         eth0      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+
+20:25:04        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:05           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:05         eth0      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+
+20:25:05        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:06           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:06         eth0      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+
+20:25:06        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:07           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:07         eth0      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+
+20:25:07        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:08           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:08         eth0      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+
+20:25:08        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:09           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:09         eth0      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+
+20:25:09        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:10           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:10         eth0      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+
+20:25:10        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:11           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:11         eth0     35.00     36.00      9.31      9.96      0.00      0.00      0.00      0.00
+
+20:25:11        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:12           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:12         eth0    681.00    494.00     73.80  12632.12      0.00      0.00      0.00      0.00
+
+20:25:12        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:13           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:13         eth0   5806.93   6616.83    434.83 150071.80      0.00      0.00      0.00      0.00
+
+20:25:13        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:14           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:14         eth0   9105.00  11064.00    647.85 156755.18      0.00      0.00      0.00      0.00
+
+20:25:14        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:15           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:15         eth0   9699.00  11674.00    692.28 167868.75      0.00      0.00      0.00      0.00
+
+20:25:15        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:16           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:16         eth0   9242.00  11151.00    657.59 158666.73      0.00      0.00      0.00      0.00
+
+20:25:16        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:17           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:17         eth0   7996.00   9755.00    572.68 142489.20      0.00      0.00      0.00      0.00
+
+20:25:17        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:18           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:18         eth0   8291.00  10082.00    595.41 151703.88      0.00      0.00      0.00      0.00
+
+20:25:18        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:19           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:19         eth0   8101.00   9795.00    580.34 144567.42      0.00      0.00      0.00      0.00
+
+20:25:19        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:20           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:20         eth0   8555.00  10394.00    611.30 151665.60      0.00      0.00      0.00      0.00
+
+20:25:20        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:21           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:21         eth0   9542.00  11565.00    680.42 160413.12      0.00      0.00      0.00      0.00
+
+20:25:21        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:22           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:22         eth0   8949.00  10935.00    640.81 160774.87      0.00      0.00      0.00      0.00
+
+20:25:22        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:23           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:23         eth0  10233.00  12431.00    725.16 163711.20      0.00      0.00      0.00      0.00
+
+20:25:23        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:24           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:24         eth0  10061.00  12192.00    713.29 162684.88      0.00      0.00      0.00      0.00
+
+20:25:24        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:25           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:25         eth0   7793.00   9594.00    560.54 146276.58      0.00      0.00      0.00      0.00
+
+20:25:25        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:26           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:26         eth0   7907.00   9635.00    565.65 143095.52      0.00      0.00      0.00      0.00
+
+20:25:26        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:27           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:27         eth0   7969.00   9725.00    573.01 151585.71      0.00      0.00      0.00      0.00
+
+20:25:27        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:28           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:28         eth0   8070.00   9762.00    584.29 160900.64      0.00      0.00      0.00      0.00
+
+20:25:28        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:29           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:29         eth0   7761.00   9602.00    561.28 155224.64      0.00      0.00      0.00      0.00
+
+20:25:29        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:30           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:30         eth0   7233.00   8847.00    524.08 149857.67      0.00      0.00      0.00      0.00
+
+20:25:30        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:31           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:31         eth0   7287.00   8646.00    527.27 145463.27      0.00      0.00      0.00      0.00
+
+20:25:31        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:32           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:32         eth0   8098.00   9806.00    585.20 158644.19      0.00      0.00      0.00      0.00
+
+20:25:32        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:33           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:33         eth0   7964.00   9493.00    575.66 158287.44      0.00      0.00      0.00      0.00
+
+20:25:33        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:34           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:34         eth0   8610.00  10524.00    619.21 160983.28      0.00      0.00      0.00      0.00
+
+20:25:34        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:35           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:35         eth0   8636.00  10564.00    618.75 159587.91      0.00      0.00      0.00      0.00
+
+20:25:35        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:36           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:36         eth0   7232.00   8862.00    525.19 146485.11      0.00      0.00      0.00      0.00
+
+20:25:36        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:37           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:37         eth0   8646.00  10516.00    619.07 152290.34      0.00      0.00      0.00      0.00
+
+20:25:37        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:38           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:38         eth0   9465.00  11568.00    676.76 166824.55      0.00      0.00      0.00      0.00
+
+20:25:38        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:39           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:39         eth0   7576.00   9376.00    548.57 151133.83      0.00      0.00      0.00      0.00
+
+20:25:39        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:40           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:40         eth0   8646.00  10702.00    623.99 165173.23      0.00      0.00      0.00      0.00
+
+20:25:40        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:41           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:41         eth0   7836.00   9678.00    565.94 153211.71      0.00      0.00      0.00      0.00
+
+20:25:41        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:42           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:42         eth0   9750.00  12115.00    696.81 167326.54      0.00      0.00      0.00      0.00
+
+20:25:42        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:43           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:43         eth0  12610.00  15808.00    901.03 216156.80      0.00      0.00      0.00      0.00
+
+20:25:43        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:44           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:44         eth0  13665.00  16716.00    973.48 228254.66      0.00      0.00      0.00      0.00
+
+20:25:44        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:45           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:45         eth0  11928.00  14568.00    848.79 202759.37      0.00      0.00      0.00      0.00
+
+20:25:45        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:46           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:46         eth0  11028.00  13569.00    789.16 197367.84      0.00      0.00      0.00      0.00
+
+20:25:46        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:47           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:47         eth0  12499.00  15187.00    891.17 210136.82      0.00      0.00      0.00      0.00
+
+20:25:47        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:48           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:48         eth0  11834.00  14351.00    843.86 201614.25      0.00      0.00      0.00      0.00
+
+20:25:48        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:49           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:49         eth0  58614.00  73735.00   4152.10 214319.59      0.00      0.00      0.00      0.00
+
+20:25:49        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:50           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:50         eth0  66568.00  88414.00   4714.72 217083.45      0.00      0.00      0.00      0.00
+
+20:25:50        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:51           lo     14.00     14.00      1.44      1.44      0.00      0.00      0.00      0.00
+20:25:51         eth0  64212.00  91466.00   4397.92 205722.79      0.00      0.00      0.00      0.00
+
+20:25:51        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:52           lo      4.00      4.00      0.42      0.42      0.00      0.00      0.00      0.00
+20:25:52         eth0  65752.00  99118.00   4463.30 204559.90      0.00      0.00      0.00      0.00
+
+20:25:52        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:53           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:53         eth0  65353.00  96658.00   4428.47 204526.23      0.00      0.00      0.00      0.00
+
+20:25:53        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:54           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:54         eth0  65293.00  96166.00   4420.51 203720.60      0.00      0.00      0.00      0.00
+
+20:25:54        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:55           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:55         eth0  65490.00  97690.00   4431.53 203557.64      0.00      0.00      0.00      0.00
+
+20:25:55        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:56           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:56         eth0  65467.00  96933.00   4444.02 205037.01      0.00      0.00      0.00      0.00
+
+20:25:56        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:57           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:57         eth0  65141.00  96245.00   4414.25 204146.79      0.00      0.00      0.00      0.00
+
+20:25:57        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:58           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:25:58         eth0  65533.00  97646.00   4444.80 204526.65      0.00      0.00      0.00      0.00
+
+20:25:58        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:25:59           lo      4.00      4.00      0.42      0.42      0.00      0.00      0.00      0.00
+20:25:59         eth0  64863.00  95709.00   4388.29 203464.39      0.00      0.00      0.00      0.00
+
+20:25:59        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:00           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:00         eth0  65283.00  95755.00   4430.64 204166.67      0.00      0.00      0.00      0.00
+
+20:26:00        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:01           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:01         eth0  64966.00  96957.00   4397.25 203591.54      0.00      0.00      0.00      0.00
+
+20:26:01        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:02           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:02         eth0  65413.00  98294.00   4431.31 204292.34      0.00      0.00      0.00      0.00
+
+20:26:02        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:03           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:03         eth0  65406.00  97064.00   4435.66 204394.94      0.00      0.00      0.00      0.00
+
+20:26:03        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:04           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:04         eth0  65306.00  95846.00   4425.05 204046.02      0.00      0.00      0.00      0.00
+
+20:26:04        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:05           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:05         eth0  65747.00  98181.00   4456.03 204548.70      0.00      0.00      0.00      0.00
+
+20:26:05        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:06           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:06         eth0  65232.00  96255.00   4413.48 203622.14      0.00      0.00      0.00      0.00
+
+20:26:06        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:07           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:07         eth0  65620.00  98314.00   4443.35 204044.09      0.00      0.00      0.00      0.00
+
+20:26:07        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:08           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:08         eth0  65293.00  96914.00   4417.72 203650.58      0.00      0.00      0.00      0.00
+
+20:26:08        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:09           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:09         eth0  64372.00  94560.00   4363.12 203790.61      0.00      0.00      0.00      0.00
+
+20:26:09        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:10           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:10         eth0  65589.00  97079.00   4442.77 204078.25      0.00      0.00      0.00      0.00
+
+20:26:10        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:11           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:11         eth0  65231.00  95833.00   4420.91 203775.03      0.00      0.00      0.00      0.00
+
+20:26:11        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:12           lo     10.00     10.00      0.73      0.73      0.00      0.00      0.00      0.00
+20:26:12         eth0  66061.00  98898.00   4496.00 205041.07      0.00      0.00      0.00      0.00
+
+20:26:12        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:13           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:13         eth0  65542.00  97926.00   4442.54 204445.11      0.00      0.00      0.00      0.00
+
+20:26:13        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:14           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:14         eth0  65354.00  96683.00   4425.45 203721.83      0.00      0.00      0.00      0.00
+
+20:26:14        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:15           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:15         eth0  65589.00  98444.00   4448.63 204758.91      0.00      0.00      0.00      0.00
+
+20:26:15        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:16           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:16         eth0  65727.00  98957.00   4453.62 204363.29      0.00      0.00      0.00      0.00
+
+20:26:16        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:17           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:17         eth0  65067.00  96510.00   4405.39 203978.10      0.00      0.00      0.00      0.00
+
+20:26:17        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:18           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:18         eth0  65409.00  98449.00   4435.40 204908.43      0.00      0.00      0.00      0.00
+
+20:26:18        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:19           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:19         eth0  65180.00  96926.00   4414.81 203788.02      0.00      0.00      0.00      0.00
+
+20:26:19        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:20           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:20         eth0  65584.00  97923.00   4441.41 204245.44      0.00      0.00      0.00      0.00
+
+20:26:20        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:21           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:21         eth0  65488.00  97259.00   4439.64 204289.00      0.00      0.00      0.00      0.00
+
+20:26:21        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:22           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:22         eth0  65749.00  98884.00   4456.27 204639.33      0.00      0.00      0.00      0.00
+
+20:26:22        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:23           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:23         eth0  65474.00  96838.00   4437.47 204095.47      0.00      0.00      0.00      0.00
+
+20:26:23        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:24           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:24         eth0  66127.00 100703.00   4477.74 204431.56      0.00      0.00      0.00      0.00
+
+20:26:24        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:25           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:25         eth0  66240.00 100142.00   4491.61 204992.68      0.00      0.00      0.00      0.00
+
+20:26:25        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:26           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:26         eth0  66145.00  99828.00   4485.72 204815.13      0.00      0.00      0.00      0.00
+
+20:26:26        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:27           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:27         eth0  66487.00 101196.00   4503.88 204803.31      0.00      0.00      0.00      0.00
+
+20:26:27        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:28           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:28         eth0  65586.00  97982.00   4446.15 204417.70      0.00      0.00      0.00      0.00
+
+20:26:28        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:29           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:29         eth0  65516.00  96998.00   4442.66 204470.56      0.00      0.00      0.00      0.00
+
+20:26:29        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:30           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:30         eth0  65454.00  97500.00   4433.56 204093.55      0.00      0.00      0.00      0.00
+
+20:26:30        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:31           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:31         eth0  65506.00  98205.00   4439.87 204262.57      0.00      0.00      0.00      0.00
+
+20:26:31        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:32           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:32         eth0  66004.00  98563.00   4493.00 205068.00      0.00      0.00      0.00      0.00
+
+20:26:32        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:33           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:33         eth0  65706.00  99285.00   4452.25 204368.31      0.00      0.00      0.00      0.00
+
+20:26:33        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:34           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:34         eth0  65806.00  99617.00   4461.53 204869.11      0.00      0.00      0.00      0.00
+
+20:26:34        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:35           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:35         eth0  65688.00  97625.00   4450.86 204305.88      0.00      0.00      0.00      0.00
+
+20:26:35        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:36           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:36         eth0  65321.00  97902.00   4427.54 204485.18      0.00      0.00      0.00      0.00
+
+20:26:36        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:37           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:37         eth0  65917.00  98384.00   4465.53 204228.32      0.00      0.00      0.00      0.00
+
+20:26:37        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:38           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:38         eth0  65913.00  99944.00   4461.88 204242.51      0.00      0.00      0.00      0.00
+
+20:26:38        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:39           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:39         eth0  65871.00  98438.00   4465.17 204545.00      0.00      0.00      0.00      0.00
+
+20:26:39        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:40           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:40         eth0  65372.00  96848.00   4431.59 203954.01      0.00      0.00      0.00      0.00
+
+20:26:40        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:41           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:41         eth0  64669.00  95411.00   4383.59 203741.56      0.00      0.00      0.00      0.00
+
+20:26:41        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:42           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:42         eth0  65772.00  98400.00   4457.68 204411.69      0.00      0.00      0.00      0.00
+
+20:26:42        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:43           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:43         eth0  65287.00  96919.00   4421.93 203904.64      0.00      0.00      0.00      0.00
+
+20:26:43        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:44           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:44         eth0  65812.00  98749.00   4454.74 203807.22      0.00      0.00      0.00      0.00
+
+20:26:44        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:45           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:45         eth0  65547.00  97773.00   4440.19 204084.29      0.00      0.00      0.00      0.00
+
+20:26:45        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:46           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:46         eth0  66139.00  99927.00   4479.78 204554.56      0.00      0.00      0.00      0.00
+
+20:26:46        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:47           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:47         eth0  66352.00 100594.00   4490.59 204226.37      0.00      0.00      0.00      0.00
+
+20:26:47        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:48           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:48         eth0  65349.00  97679.00   4427.37 203898.59      0.00      0.00      0.00      0.00
+
+20:26:48        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:49           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:49         eth0  64865.00  95776.00   4393.89 203850.05      0.00      0.00      0.00      0.00
+
+20:26:49        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:50           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:50         eth0  65368.00  97332.00   4426.52 203838.63      0.00      0.00      0.00      0.00
+
+20:26:50        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:51           lo     14.00     14.00      1.44      1.44      0.00      0.00      0.00      0.00
+20:26:51         eth0  65926.00  99319.00   4476.95 203846.19      0.00      0.00      0.00      0.00
+
+20:26:51        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:52           lo      3.00      3.00      0.26      0.26      0.00      0.00      0.00      0.00
+20:26:52         eth0  65695.00  97847.00   4453.53 204319.22      0.00      0.00      0.00      0.00
+
+20:26:52        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:53           lo      1.00      1.00      0.08      0.08      0.00      0.00      0.00      0.00
+20:26:53         eth0  65644.00  98350.00   4448.70 204241.76      0.00      0.00      0.00      0.00
+
+20:26:53        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:54           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:54         eth0  65747.00 100038.00   4461.64 204711.24      0.00      0.00      0.00      0.00
+
+20:26:54        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:55           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:55         eth0  65411.00  97838.00   4428.34 203724.94      0.00      0.00      0.00      0.00
+
+20:26:55        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:56           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:56         eth0  65260.00  96521.00   4423.93 204154.89      0.00      0.00      0.00      0.00
+
+20:26:56        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:57           lo      4.00      4.00      0.69      0.69      0.00      0.00      0.00      0.00
+20:26:57         eth0  64924.00  96262.00   4398.29 203819.02      0.00      0.00      0.00      0.00
+
+20:26:57        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:58           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:58         eth0  65864.00  98642.00   4464.86 204197.33      0.00      0.00      0.00      0.00
+
+20:26:58        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:26:59           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:26:59         eth0  65636.00  98413.00   4448.33 204350.40      0.00      0.00      0.00      0.00
+
+20:26:59        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:27:00           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:27:00         eth0  66321.00  99823.00   4493.65 204840.99      0.00      0.00      0.00      0.00
+
+20:27:00        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:27:01           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:27:01         eth0  65645.00  99296.00   4449.12 204303.71      0.00      0.00      0.00      0.00
+
+20:27:01        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:27:02           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:27:02         eth0  66264.00 100466.00   4489.39 204523.41      0.00      0.00      0.00      0.00
+
+20:27:02        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:27:03           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:27:03         eth0  66587.00 100962.00   4516.97 205079.15      0.00      0.00      0.00      0.00
+
+20:27:03        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:27:04           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:27:04         eth0  66640.00 101825.00   4517.23 205157.81      0.00      0.00      0.00      0.00
+
+20:27:04        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:27:05           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:27:05         eth0  65906.00  99680.00   4468.93 204656.87      0.00      0.00      0.00      0.00
+
+20:27:05        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:27:06           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:27:06         eth0  65374.00  96901.00   4433.41 204242.49      0.00      0.00      0.00      0.00
+
+20:27:06        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:27:07           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:27:07         eth0  65754.00  97471.00   4459.18 204573.69      0.00      0.00      0.00      0.00
+
+20:27:07        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:27:08           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:27:08         eth0  66151.00  99859.00   4482.77 204717.29      0.00      0.00      0.00      0.00
+
+20:27:08        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:27:09           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:27:09         eth0  65918.00  98589.00   4467.29 204576.54      0.00      0.00      0.00      0.00
+
+20:27:09        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:27:10           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:27:10         eth0  65917.00  98078.00   4465.68 204018.69      0.00      0.00      0.00      0.00
+
+20:27:10        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:27:11           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:27:11         eth0  66312.00 100129.00   4491.47 204378.77      0.00      0.00      0.00      0.00
+
+20:27:11        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:27:12           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:27:12         eth0  65019.00  97623.00   4396.08 202510.47      0.00      0.00      0.00      0.00
+
+20:27:12        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:27:13           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:27:13         eth0   3251.00   5072.00    225.51  17783.34      0.00      0.00      0.00      0.00
+
+20:27:13        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:27:14           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:27:14         eth0    517.00    265.00     34.51     22.60      0.00      0.00      0.00      0.00
+
+20:27:14        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:27:15           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:27:15         eth0      1.00      1.00      0.05      1.48      0.00      0.00      0.00      0.00
+
+20:27:15        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:27:16           lo      4.00      4.00      0.42      0.42      0.00      0.00      0.00      0.00
+20:27:16         eth0     14.00     11.00      4.97      3.68      0.00      0.00      0.00      0.00
+
+20:27:16        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:27:17           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:27:17         eth0      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+
+20:27:17        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:27:18           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:27:18         eth0      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+
+20:27:18        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:27:19           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:27:19         eth0     13.00     13.00      2.84      3.99      0.00      0.00      0.00      0.00
+
+20:27:19        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+20:27:20           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+20:27:20         eth0      3.00      4.00      0.35      1.23      0.00      0.00      0.00      0.00
