@@ -1,0 +1,1 @@
+256 KiB payload: 600/800/1000/1200 rps need about 1.258/1.678/2.097/2.517 Gbit/s, excluding overhead and retransmissions. Higher load may saturate network or client; ss snapshots alone cannot identify cause.

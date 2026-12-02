@@ -1,0 +1,5 @@
+Prediction recorded before the load test.
+For a 256 KiB response, payload bit/s = target rps * 256 * 1024 * 8.
+600/800/1000/1200 rps: approximately 1.258/1.678/2.097/2.517 Gbit/s.
+Protocol overhead and retransmissions are excluded. Recalculate if payload or rates change.
+Configured target rates: 600,800,1000,1200

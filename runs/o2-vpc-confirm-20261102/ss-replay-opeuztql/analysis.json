@@ -1,0 +1,54 @@
+[
+  {
+    "step": 1,
+    "target_rps": 600,
+    "ok_rps": 602.7,
+    "p99_ms": 7.38,
+    "timeouts": 0,
+    "dropped": 0,
+    "socket_samples": 219,
+    "active_retrans_socket_samples": 0,
+    "tx_samples": 25,
+    "tx_kib_s_avg": 154400.8696,
+    "tx_gbit_s_avg": 1.2648519237632
+  },
+  {
+    "step": 2,
+    "target_rps": 800,
+    "ok_rps": 739.5,
+    "p99_ms": 1807.69,
+    "timeouts": 75,
+    "dropped": 1818,
+    "socket_samples": 5634,
+    "active_retrans_socket_samples": 3167,
+    "tx_samples": 25,
+    "tx_kib_s_avg": 205083.004,
+    "tx_gbit_s_avg": 1.6800399687679999
+  },
+  {
+    "step": 3,
+    "target_rps": 1000,
+    "ok_rps": 715.7,
+    "p99_ms": 1932.96,
+    "timeouts": 95,
+    "dropped": 8445,
+    "socket_samples": 6471,
+    "active_retrans_socket_samples": 3625,
+    "tx_samples": 25,
+    "tx_kib_s_avg": 204495.0464,
+    "tx_gbit_s_avg": 1.6752234201087999
+  },
+  {
+    "step": 4,
+    "target_rps": 1200,
+    "ok_rps": 716.1,
+    "p99_ms": 1886.35,
+    "timeouts": 81,
+    "dropped": 14383,
+    "socket_samples": 6469,
+    "active_retrans_socket_samples": 3600,
+    "tx_samples": 25,
+    "tx_kib_s_avg": 204350.68039999998,
+    "tx_gbit_s_avg": 1.6740407738368
+  }
+]

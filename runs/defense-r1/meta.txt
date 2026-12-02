@@ -1,0 +1,28 @@
+名字: defense-r1
+开始: 2026-11-04T22:26:41+08:00
+主机: Linux 5.15.0-186-generic x86_64
+CPU: 2 个逻辑核；Intel(R) Xeon(R) Platinum 8378C CPU @ 2.80GHz
+内存: 3719 MiB，available 2868 MiB
+数据目录: data → /dev/vda1（ext4），统计的磁盘: vda
+enrolld: pid 1077894，绑定的核 1
+loadgen: 绑定的核 0
+接口: /api/courses/{id}；SLO 阈值 0.05s
+promsteps 变量: route=/api/courses/{id} slo=0.05 cpus=1 disk=vda
+仓库提交: 9b23f1a，未提交的改动 1 处
+压测命令: bin/loadgen '-url' 'http://127.0.0.1:8080/api/courses/1' '-rates' '77,154,231,269,308,346,384,423,461'
+enrolld /config:
+{
+  "addr": "127.0.0.1:8080",
+  "work": 200000,
+  "pool": 4,
+  "db_ms": 10,
+  "pool_timeout": "1s",
+  "sync": "each",
+  "sync_interval": "1s",
+  "data": "data",
+  "go_version": "go1.26.0",
+  "gomaxprocs": 1,
+  "gogc": "",
+  "pid": 1077894,
+  "started": "2026-11-04T22:03:03+08:00"
+}
